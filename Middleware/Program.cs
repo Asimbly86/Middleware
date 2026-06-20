@@ -31,6 +31,7 @@ app.Run(async (context) =>
 {
     await context.Response.WriteAsync("Hello Asim\n");
 });
-
+app.UseAuthentication();
+app.UseAuthorization();
 
 app.Run();
